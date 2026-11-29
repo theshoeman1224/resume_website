@@ -17,11 +17,11 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@astrojs/sitemap": "^3.7.5",
-    "astro": "^7.4.12",
+    "@astrojs/sitemap": "^3.7.6",
+    "astro": "^7.4.13",
     "typescript": "^6.0.3",
-    "vitest": "^5.1.0",
-    "wrangler": "^4.164.0",
+    "vitest": "^5.1.1",
+    "wrangler": "^4.168.0",
     "yaml": "^2.9.0"
   },
   "engines": {
