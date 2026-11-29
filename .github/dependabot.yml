@@ -6,6 +6,7 @@ version: 2
 updates:
   - package-ecosystem: npm
     directory: /
+    assignees: [theshoeman1224]
     schedule:
       interval: weekly
     cooldown:
@@ -16,6 +17,7 @@ updates:
 
   - package-ecosystem: github-actions
     directory: /
+    assignees: [theshoeman1224]
     schedule:
       interval: weekly
     cooldown:
